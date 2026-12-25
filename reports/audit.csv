@@ -1,0 +1,3 @@
+Split,Original,Kept,Excluded,Labels,Median words,P95 words
+Train,2936,2845,91,5,74.0,337.0
+Test,1955,1896,59,5,74.0,377.25
